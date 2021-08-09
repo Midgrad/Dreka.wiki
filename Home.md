@@ -1,7 +1,7 @@
 # Welcome to the Dreka wiki!
 
 ### Developers guide
-1. Building from source
+1. [Building from source](https://github.com/Midgrad/Dreka/wiki/Building-from-source)
 2. Deploying binaries
 3. Architecture 
 4. Workflow
