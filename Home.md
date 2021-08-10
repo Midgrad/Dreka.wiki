@@ -10,6 +10,6 @@
 7. Testing
 
 ### Users guide
-1. App overview
+1. [Dreka overview](https://github.com/Midgrad/Dreka/wiki/Dreka-overview)
 2. Modules overview
 3. Reporing issues and feature request
