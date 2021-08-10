@@ -31,7 +31,8 @@ npm run build
 ```
 5. Run it!
 ```
-npm run start
+npm run start_release
+npm run start_debug
 ```
 
 Alternativly you can use Qt Creator IDE opening root CMakeLists.txt or VsCode/Atom/etc using npm commands to configure the project.
