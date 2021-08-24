@@ -1,5 +1,5 @@
-# C++ code style
+###  C++ code style
 
-# QML code style
+###  QML code style
 
-# JavaScript code style
+###  JavaScript code style
