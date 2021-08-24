@@ -5,8 +5,8 @@
 2. Deploying binaries
 3. [Architecture](https://github.com/Midgrad/Dreka/wiki/Architecture) 
 4. Workflow
-5. Coding Standards
-6. Coding Styles
+5. [Coding Standards](https://github.com/Midgrad/Dreka/wiki/Coding-Standards)
+6. [Coding Styles](https://github.com/Midgrad/Dreka/wiki/Coding-Styles)
 7. Testing
 
 ### Users guide
