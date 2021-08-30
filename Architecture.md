@@ -10,10 +10,10 @@ Dreka is being developed as a part of Midgrad ecosystem and designed as lightwei
 
 **UI layer** layer can be represented with QML and WEB (html + js) views, which can interact with QObject-based Controllers using JSON API.  
 
-**App layer** is the appliction logic layer providing initialization logic, loader and modules. 
+**Presentation layer** contains controlles and adapter objects to chain UI views and domain objects work together without knoking of each other. 
 
-**Endpoint layer** contains controlles and adapter objects to chain UI views and domain objects work together without knoking of each other.  
+**App layer** is the appliction logic layer providing initialization logic, loader and modules.  
 
 **Domain layer** is the heart of the application, in contains buisnes (domain) logic classes, entities and value objects.
 
-**Infra layer** contains infrastructure classes for other layers, including protocol and realization specific logic.
+**Data source layer** contains infrastructure and endpoint-specific classes e.g protocols, databases, parsers and etc.
