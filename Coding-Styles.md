@@ -2,21 +2,22 @@
 
 Includes should be grouped into categories and placed in this order:
 1. implementation header
-
 1. group 1
-
 1. group 2
 
 For example:
 
-`#include "heartbeat_handler.h"`
+```
+#include "heartbeat_handler.h"
 
-`#include <QDebug>`
-`#include <QJsonArray>`
+#include <QDebug>
+#include <QJsonArray>
 
-`#include "common_tmi.h"`
-`#include "mavlink_protocol_helpers.h"`
-`#include "mode_helper_factory.h"`
+
+#include "common_tmi.h"
+#include "mavlink_protocol_helpers.h"
+#include "mode_helper_factory.h"
+```
 
 ###  QML code style
 
