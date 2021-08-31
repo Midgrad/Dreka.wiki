@@ -1,7 +1,7 @@
 ###  C++ code style
 
 Includes should be grouped into categories and placed in this order:
-1. implementation header
+1. implementation header or interface
 1. group 1
 1. group 2
 
