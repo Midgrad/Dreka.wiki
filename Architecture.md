@@ -16,4 +16,4 @@ Dreka is being developed as a part of Midgrad ecosystem and designed as lightwei
 
 **Domain layer** is the heart of the application, in contains buisnes (domain) logic classes, entities and value objects.
 
-**Infra layer** contains infrastructure and endpoint-specific classes e.g protocols, databases, parsers and etc.
+**Data source layer** contains infrastructure and endpoint-specific classes e.g protocols, databases, parsers and etc.
