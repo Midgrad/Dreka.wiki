@@ -9,3 +9,7 @@
 7. Slots and signal handler functions (QML) must be named like on'SignalName'. Example: `onPositionChanged`.
 8. Name interfaces (ISP from SOLID) with `I` prefix. Examples: `IUser`, `IVehicle`, `IControlFactory`. 
 10. Use abbreviations in code only from [dictionary](https://github.com/Midgrad/Dreka/wiki/Dictionary).
+
+### Classes
+
+1. Classes must have one main constructor. Auxiliary constructors must call main constructor of this class.
