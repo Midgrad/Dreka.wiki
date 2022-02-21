@@ -11,7 +11,7 @@ Dreka is being developed as a part of Midgrad ecosystem and designed as lightwei
 
 ### Layers
 
-**UI ** can be represented with QML and WEB views, which can interact with presentation layer controllers using JSON-based API.  
+**UI** can be represented with QML and WEB views, which can interact with presentation layer controllers using JSON-based API.  
 
 **Presentation layer** contains controlles, adapter and presentation models. THey are all help views, application and domain objects work together without knoking of each other. 
 
