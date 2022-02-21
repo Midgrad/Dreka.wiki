@@ -1,6 +1,9 @@
 # Welcome to the Dreka wiki!
 
 ### Developers guide
+
+[Miro](https://miro.com/app/board/o9J_l3d7o8I=/) project reference for this wiki.
+
 1. [Building from source](https://github.com/Midgrad/Dreka/wiki/Building-from-source)
 2. Deploying binaries
 3. [Top level architecture](https://github.com/Midgrad/Dreka/wiki/Top-level-architecture) 
