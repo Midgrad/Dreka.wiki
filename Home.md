@@ -4,10 +4,10 @@
 
 [Miro](https://miro.com/app/board/o9J_l3d7o8I=/) project reference for this wiki.
 
-1. [Building from source](https://github.com/Midgrad/Dreka/wiki/Building-from-source)
-2. Deploying binaries
-3. [Top level architecture](https://github.com/Midgrad/Dreka/wiki/Top-level-architecture) 
-4. [Contextes](https://github.com/Midgrad/Dreka/wiki/Contextes) 
+1. [Top level architecture](https://github.com/Midgrad/Dreka/wiki/Top-level-architecture) 
+2. [Contextes](https://github.com/Midgrad/Dreka/wiki/Contextes) 
+3. [Building from source](https://github.com/Midgrad/Dreka/wiki/Building-from-source)
+4. Deploying binaries
 5. Workflow
 6. [Coding Standards](https://github.com/Midgrad/Dreka/wiki/Coding-Standards)
 7. [Coding Styles](https://github.com/Midgrad/Dreka/wiki/Coding-Styles)
