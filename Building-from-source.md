@@ -1,7 +1,3 @@
-# Building from source
-
-[Home](https://github.com/Midgrad/Dreka/wiki/Home)
-
 ### Building on linux 
 
 Build instructions sutitable for Ubuntu-based distros > 20.04
@@ -34,4 +30,4 @@ npm run build
 npm run start_release
 ```
 
-Alternativly you can use Qt Creator IDE opening root CMakeLists.txt or VsCode/Atom/etc using npm commands to configure the project.
+Alternativly you can use Qt Creator IDE opening root CMakeLists.txt or VsCode/Atom/CLion/etc opening folder.
