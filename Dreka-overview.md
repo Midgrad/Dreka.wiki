@@ -2,10 +2,4 @@
 
 [Home](https://github.com/Midgrad/Dreka/wiki/Home)
 
-### Conception
-
-https://miro.com/app/board/o9J_l3d7o8I=/
-
-### Layers
-
-https://miro.com/app/board/o9J_l3d1ito=/
+![image](https://user-images.githubusercontent.com/2522130/154931436-139918b7-3b74-441d-bc34-2a1b61fdc621.png)
