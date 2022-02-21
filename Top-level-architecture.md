@@ -1,9 +1,8 @@
 ### Conception
 
-Dreka is being developed as a part of Midgrad ecosystem and designed as lightweight, crossplaform and signle application groun control station. Dreka have modular architecture, which means that most of functionality delivired with dynamic loading modules (plugins). Modules based on  core library [kjarni](https://github.com/Midgrad/kjarni), and shared with other Midgrad solutions.
+Dreka is being developed as a part of Midgrad ecosystem and designed as lightweight, crossplaform and signle application ground control software. Dreka have modular architecture, which means that most of functionality delivired with dynamic loading modules (plugins). Modules based on core library [kjarni](https://github.com/Midgrad/kjarni), and shared with other Midgrad solutions.
 
 ![image](https://user-images.githubusercontent.com/2522130/154931516-ab8f6fc5-17a7-48d0-bca1-294499754d48.png)
-
 
 ### Layers
 
